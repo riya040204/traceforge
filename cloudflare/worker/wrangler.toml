@@ -1,0 +1,8 @@
+name = "traceforge-api"
+main = "src/index.js"
+compatibility_date = "2026-12-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "traceforge-db"
+database_id = "2d6c83eb-33a2-44d1-bbd7-812c2e40aab1"
