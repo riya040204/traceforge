@@ -82,7 +82,7 @@ function App() {
       setError("");
     } catch {
       setError(
-        `API unavailable at ${API}. Check that FastAPI is running on port 8000.`,
+        `API unavailable at ${API}. Check that the TraceForge Cloud API is reachable.`,
       );
     }
   }, []);
@@ -639,7 +639,7 @@ function App() {
             <span>TRACEFORGE</span>
             <i /> RELIABILITY ENGINEERING PLATFORM{" "}
             <span className="footer-right">
-              LOCAL DEMO ENVIRONMENT · API v0.2.0
+              CLOUDFLARE DEMO ENVIRONMENT · API v0.2.0
             </span>
           </footer>
         </div>
@@ -1088,7 +1088,7 @@ function ChaosPage({
             <strong>Payment Service</strong>
             <span>GET /api/demo/payment</span>
           </div>
-          <span className="target-tag">LOCAL DEMO</span>
+          <span className="target-tag">CLOUD DEMO</span>
         </div>
         <div className="control-block">
           <div className="control-label">
@@ -1156,7 +1156,7 @@ function ChaosPage({
             <p>
               {active
                 ? `Injecting ${data?.experiment?.delay_ms} ms of latency. The experiment will automatically expire.`
-                : "Fault injection is restricted to the local demo payment endpoint and expires automatically."}
+                : "Fault injection is restricted to the demo payment endpoint and expires automatically."}
             </p>
           </div>
         </div>
@@ -1245,7 +1245,7 @@ function IncidentsPage({ events, active }) {
         <PanelHeader
           kicker="EVENT HISTORY"
           title="Incident and experiment timeline"
-          subtitle="Recorded events from the local TraceForge API"
+          subtitle="	Recorded events from the TraceForge Cloud API"
         />
         <ActivityTimeline events={events} />
       </section>
